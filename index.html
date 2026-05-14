@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luxury digital experiences crafted with precision. Premium web design, development, and optimization services for discerning brands.">
+    <meta name="keywords" content="luxury web design, premium development, exclusive digital solutions, high-end websites">
+    <meta name="author" content="Creative Luxury Studios">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Creative Luxury - Premium Digital Experiences">
+    <meta property="og:description" content="Luxury digital experiences crafted with precision. Premium web design and development.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://creativeluxury.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Creative Luxury - Premium Digital Experiences">
+    <title>Creative Luxury | Premium Web Design & Development</title>
+
+    <!-- TailwindCSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Configuration for Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            gold: '#D4AF37',
+                            'gold-dark': '#AA8C2C',
+                            'gold-light': '#E8D5B7',
+                            black: '#0A0A0A',
+                            'black-light': '#1A1A1A',
+                            'black-lighter': '#2A2A2A',
+                            emerald: '#1B4D3E',
+                            cream: '#F5F1E8',
+                            white: '#FFFFFF',
+                        },
+                        primary: '#0A0A0A',
+                        accent: '#D4AF37',
+                        'accent-dark': '#AA8C2C',
+                        success: '#10b981',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 2s infinite',
+                        'pulse-slow': 'pulse 3s infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                        'float-delayed': 'float 3s ease-in-out infinite 0.5s',
+                        'glow': 'glow 2s ease-in-out infinite',
+                        'rotate-slow': 'rotate-slow 20s linear infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                        'shimmer': 'shimmer 2s infinite',
+                        'slide-up': 'slide-up 0.6s ease-out',
+                        'flip': 'flip 0.6s ease-out',
+                        'sway': 'sway 4s ease-in-out infinite',
+                        'sway-delayed': 'sway 4s ease-in-out infinite 0.7s',
+                        'orbit': 'orbit 8s linear infinite',
+                        'orbit-delayed': 'orbit 8s linear infinite 2s',
+                        'elegant-glow': 'elegant-glow 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        glow: {
+                            '0%, 100%': { boxShadow: '0 0 5px rgba(212, 175, 55, 0.5)' },
+                            '50%': { boxShadow: '0 0 20px rgba(212, 175, 55, 0.8)' },
+                        },
+                        'rotate-slow': {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.7' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-1000px 0' },
+                            '100%': { backgroundPosition: '1000px 0' },
+                        },
+                        'slide-up': {
+                            'from': { opacity: '0', transform: 'translateY(30px)' },
+                            'to': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        flip: {
+                            '0%': { transform: 'rotateY(0deg)' },
+                            '100%': { transform: 'rotateY(360deg)' },
+                        },
+                        sway: {
+                            '0%, 100%': { transform: 'translateX(-30px) rotate(-5deg)' },
+                            '50%': { transform: 'translateX(30px) rotate(5deg)' },
+                        },
+                        'sway-delayed': {
+                            '0%, 100%': { transform: 'translateX(30px) rotate(5deg)' },
+                            '50%': { transform: 'translateX(-30px) rotate(-5deg)' },
+                        },
+                        orbit: {
+                            '0%': { transform: 'rotate(0deg) translateX(60px) rotate(0deg)', opacity: '0.3' },
+                            '25%': { opacity: '0.6' },
+                            '50%': { opacity: '0.9' },
+                            '75%': { opacity: '0.6' },
+                            '100%': { transform: 'rotate(360deg) translateX(60px) rotate(-360deg)', opacity: '0.3' },
+                        },
+                        'orbit-delayed': {
+                            '0%': { transform: 'rotate(120deg) translateX(60px) rotate(-120deg)', opacity: '0.3' },
+                            '25%': { opacity: '0.6' },
+                            '50%': { opacity: '0.9' },
+                            '75%': { opacity: '0.6' },
+                            '100%': { transform: 'rotate(480deg) translateX(60px) rotate(-480deg)', opacity: '0.3' },
+                        },
+                        'elegant-glow': {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(212, 175, 55, 0.3), 0 0 40px rgba(212, 175, 55, 0.1)' },
+                            '50%': { boxShadow: '0 0 40px rgba(212, 175, 55, 0.6), 0 0 80px rgba(212, 175, 55, 0.3)' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0A0A0A 0%, #1A1A1A 50%, #0A0A0A 100%);
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        /* Luxury Title Font */
+        h1, h2, .luxury-title {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.05em;
+        }
+
+        /* Arrow-controlled background elements */
+        .bg-element {
+            position: fixed;
+            pointer-events: none;
+            transition: all 0.3s ease-out;
+        }
+
+        /* Luxury Button Animations */
+        .btn-luxury {
+            position: relative;
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8C2C 100%);
+            color: #0A0A0A;
+            border: 2px solid transparent;
+            overflow: hidden;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-size: 0.875rem;
+        }
+
+        .btn-luxury::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s ease;
+            z-index: 1;
+        }
+
+        .btn-luxury:hover::before {
+            left: 100%;
+        }
+
+        .btn-luxury:hover {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.6), 0 0 60px rgba(212, 175, 55, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* Luxury Glow Effect */
+        .btn-glow-luxury {
+            position: relative;
+            background: linear-gradient(135deg, #D4AF37, #AA8C2C);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.5), 0 0 40px rgba(212, 175, 55, 0.2);
+            animation: btn-glow-luxury-animation 2s ease-in-out infinite;
+        }
+
+        @keyframes btn-glow-luxury-animation {
+            0%, 100% {
+                box-shadow: 0 0 15px rgba(212, 175, 55, 0.4), 0 0 30px rgba(212, 175, 55, 0.2);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(212, 175, 55, 0.7), 0 0 60px rgba(212, 175, 55, 0.4);
+            }
+        }
+
+        /* Luxury Ripple Effect */
+        .btn-ripple {
+            position: relative;
+            overflow: visible;
+        }
+
+        .ripple {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.5);
+            transform: scale(0);
+            animation: ripple-animation 0.6s ease-out;
+            pointer-events: none;
+        }
+
+        @keyframes ripple-animation {
+            to {
+                transform: scale(4);
+                opacity: 0;
+            }
+        }
+
+        /* Luxury Bounce Button */
+        @keyframes bounce-button-luxury {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-5px) scale(1.02);
+            }
+        }
+
+        .btn-luxury:hover {
+            animation: bounce-button-luxury 0.6s ease-in-out;
+        }
+
+        /* Scroll Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        /* Luxury Service Card */
+        .luxury-card {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(42, 42, 42, 0.8) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 0.8s ease-out forwards;
+            transform: translateY(20px);
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .luxury-card:nth-child(1) { animation-delay: 0.1s; }
+        .luxury-card:nth-child(2) { animation-delay: 0.2s; }
+        .luxury-card:nth-child(3) { animation-delay: 0.3s; }
+        .luxury-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .luxury-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.25), inset 0 1px 0 rgba(212, 175, 55, 0.1);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+
+        /* Luxury Hover Lift */
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Input Focus Animation */
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #D4AF37;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1), inset 0 0 20px rgba(212, 175, 55, 0.05);
+            transition: all 0.3s ease;
+            transform: scale(1.01);
+        }
+
+        /* Luxury Counter Animation */
+        @keyframes count-up {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .counter {
+            animation: count-up 0.5s ease-out;
+            color: #D4AF37;
+        }
+
+        /* Luxury Floating Particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.8), rgba(212, 175, 55, 0));
+        }
+
+        @keyframes particle-float {
+            0% {
+                opacity: 1;
+                transform: translateY(0) translateX(0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) translateX(30px) scale(0);
+            }
+        }
+
+        .particle {
+            animation: particle-float 2s ease-out forwards;
+        }
+
+        /* Icon Rotation */
+        .icon-rotate {
+            transition: transform 0.3s ease;
+        }
+
+        .icon-rotate:hover {
+            transform: rotate(360deg) scale(1.1);
+        }
+
+        /* Luxury Badge */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 50px;
+            color: #D4AF37;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* Header Luxury Styling */
+        header {
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.95) 0%, rgba(26, 26, 26, 0.95) 100%);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Pulse Ring */
+        .pulse-ring {
+            position: relative;
+        }
+
+        .pulse-ring::after {
+            content: '';
+            position: absolute;
+            inset: -10px;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+            animation: pulse-ring-animation 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-ring-animation {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.3);
+                opacity: 0;
+            }
+        }
+
+        /* Section animations stagger */
+        .service-card {
+            animation: fadeInUp 0.8s ease-out forwards;
+            transform: translateY(20px);
+            opacity: 0;
+        }
+
+        /* Luxury line separator */
+        .luxury-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.5), transparent);
+            margin: 2rem 0;
+        }
+
+        /* Arrow key position indicator */
+        .position-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 0.75rem;
+            color: rgba(212, 175, 55, 0.5);
+            font-family: monospace;
+            z-index: 40;
+        }
+
+        /* Luxury text gradient */
+        .text-gradient-luxury {
+            background: linear-gradient(135deg, #D4AF37 0%, #E8D5B7 50%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-luxury-black text-luxury-cream overflow-x-hidden">
+
+    <!-- Position Indicator for Arrow Keys -->
+    <div class="position-indicator">↑ ↓ ← → to control background</div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="fixed top-0 w-full shadow-lg z-50 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo with rotation animation -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-luxury-gold to-luxury-gold-dark rounded-lg flex items-center justify-center icon-rotate shadow-lg">
+                    <span class="text-luxury-black font-bold text-lg">CL</span>
+                </div>
+                <span class="text-xl font-serif font-bold text-luxury-gold">CREATIVE LUXURY</span>
+            </div>
+
+            <!-- Navigation Links -->
+            <div class="hidden md:flex gap-8">
+                <a href="#services" class="text-luxury-cream hover:text-luxury-gold transition relative group text-sm font-medium tracking-wider">
+                    Services
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#about" class="text-luxury-cream hover:text-luxury-gold transition relative group text-sm font-medium tracking-wider">
+                    About
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#contact" class="text-luxury-cream hover:text-luxury-gold transition relative group text-sm font-medium tracking-wider">
+                    Contact
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold group-hover:w-full transition-all duration-300"></span>
+                </a>
+            </div>
+
+            <!-- CTA Button with glow -->
+            <a href="#contact" class="btn-glow-luxury btn-luxury btn-ripple px-6 py-2 rounded-lg transition font-medium relative">
+                Get Started
+            </a>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="mt-20 min-h-screen flex items-center justify-center bg-gradient-to-b from-luxury-black via-luxury-black-light to-luxury-black text-luxury-cream relative overflow-hidden">
+        <!-- Arrow-controlled Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <!-- Orbiting gold element 1 -->
+            <div class="bg-element absolute top-1/4 left-1/2 w-96 h-96 -ml-48 -mt-48">
+                <div class="w-full h-full relative animate-orbit">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 bg-luxury-gold rounded-full shadow-lg" style="box-shadow: 0 0 20px rgba(212, 175, 55, 0.8);"></div>
+                </div>
+            </div>
+
+            <!-- Orbiting gold element 2 -->
+            <div class="bg-element absolute top-1/4 left-1/2 w-96 h-96 -ml-48 -mt-48">
+                <div class="w-full h-full relative animate-orbit-delayed">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2 h-2 bg-luxury-gold-light rounded-full shadow-lg" style="box-shadow: 0 0 15px rgba(232, 213, 183, 0.6);"></div>
+                </div>
+            </div>
+
+            <!-- Sway element 1 -->
+            <div class="bg-element absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-luxury-gold to-transparent rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-sway"></div>
+
+            <!-- Sway element 2 -->
+            <div class="bg-element absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-tr from-luxury-emerald to-transparent rounded-full mix-blend-multiply filter blur-3xl opacity-5 animate-sway-delayed"></div>
+
+            <!-- Center floating element -->
+            <div class="bg-element absolute top-1/2 left-1/2 w-96 h-96 -ml-48 -mt-48 bg-luxury-gold rounded-full mix-blend-multiply filter blur-3xl opacity-5 animate-float"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <!-- Main Heading -->
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-serif font-bold mb-6 leading-tight">
+                <span class="text-gradient-luxury">Luxury Digital</span>
+                <br>
+                <span class="text-luxury-gold">Experiences</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-luxury-cream/80 mb-8 max-w-2xl mx-auto font-light tracking-wide">
+                Exquisite web design and development tailored for discerning brands that demand excellence.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+                <a href="#contact" class="btn-glow-luxury btn-luxury btn-ripple px-8 py-4 rounded-lg font-bold text-base transition transform hover:scale-110 relative overflow-hidden">
+                    <span class="relative z-10">Start Your Journey</span>
+                </a>
+                <a href="#services" class="border-2 border-luxury-gold text-luxury-gold hover:bg-luxury-gold hover:text-luxury-black px-8 py-4 rounded-lg font-bold text-base transition transform hover:scale-105 duration-300">
+                    View Our Work
+                </a>
+            </div>
+
+            <!-- Luxury Badges -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <div class="badge animate-slide-up" style="animation-delay: 0.5s;">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span>15+ Years Excellence</span>
+                </div>
+                <div class="badge animate-slide-up" style="animation-delay: 0.6s;">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span>500+ Premium Clients</span>
+                </div>
+                <div class="badge animate-slide-up" style="animation-delay: 0.7s;">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span>24/7 Concierge Support</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Animated Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 bg-gradient-to-b from-luxury-black-light to-luxury-black relative overflow-hidden">
+        <!-- Decorative animated elements -->
+        <div class="absolute top-20 left-10 w-32 h-32 bg-luxury-gold rounded-full opacity-5 animate-sway"></div>
+        <div class="absolute bottom-20 right-10 w-40 h-40 bg-luxury-emerald rounded-full opacity-5 animate-sway-delayed"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16 animate-fade-in-up">
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold text-luxury-cream mb-4">
+                    Our <span class="text-gradient-luxury">Premium Services</span>
+                </h2>
+                <div class="luxury-divider"></div>
+                <p class="text-lg text-luxury-cream/70 max-w-2xl mx-auto font-light">
+                    Comprehensive luxury digital solutions crafted for exceptional brands
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1 -->
+                <div class="luxury-card rounded-xl p-8 hover-lift group cursor-pointer">
+                    <div class="w-14 h-14 bg-gradient-to-br from-luxury-gold/20 to-luxury-gold/10 rounded-lg flex items-center justify-center mb-4 icon-rotate group-hover:bg-luxury-gold/40 transition-all duration-300 border border-luxury-gold/20">
+                        <svg class="w-8 h-8 text-luxury-gold group-hover:text-luxury-gold-light transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-luxury-cream mb-3">Luxury Web Design</h3>
+                    <p class="text-luxury-cream/60 text-sm leading-relaxed">Bespoke digital aesthetics that elevate your brand with elegance and precision.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="luxury-card rounded-xl p-8 hover-lift group cursor-pointer">
+                    <div class="w-14 h-14 bg-gradient-to-br from-luxury-gold/20 to-luxury-gold/10 rounded-lg flex items-center justify-center mb-4 icon-rotate group-hover:bg-luxury-gold/40 transition-all duration-300 border border-luxury-gold/20">
+                        <svg class="w-8 h-8 text-luxury-gold group-hover:text-luxury-gold-light transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4m0 0l1 1m-1-1l-1 1m-4-4l-4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-luxury-cream mb-3">Premium Development</h3>
+                    <p class="text-luxury-cream/60 text-sm leading-relaxed">High-performance code architecture built with the finest technologies.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="luxury-card rounded-xl p-8 hover-lift group cursor-pointer">
+                    <div class="w-14 h-14 bg-gradient-to-br from-luxury-gold/20 to-luxury-gold/10 rounded-lg flex items-center justify-center mb-4 icon-rotate group-hover:bg-luxury-gold/40 transition-all duration-300 border border-luxury-gold/20">
+                        <svg class="w-8 h-8 text-luxury-gold group-hover:text-luxury-gold-light transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-luxury-cream mb-3">SEO Optimization</h3>
+                    <p class="text-luxury-cream/60 text-sm leading-relaxed">Strategic optimization ensuring your brand commands top search rankings.</p>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="luxury-card rounded-xl p-8 hover-lift group cursor-pointer">
+                    <div class="w-14 h-14 bg-gradient-to-br from-luxury-gold/20 to-luxury-gold/10 rounded-lg flex items-center justify-center mb-4 icon-rotate group-hover:bg-luxury-gold/40 transition-all duration-300 border border-luxury-gold/20">
+                        <svg class="w-8 h-8 text-luxury-gold group-hover:text-luxury-gold-light transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-luxury-cream mb-3">White Glove Support</h3>
+                    <p class="text-luxury-cream/60 text-sm leading-relaxed">Dedicated concierge service ensuring seamless operations and excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="py-20 bg-gradient-to-b from-luxury-black to-luxury-black-light relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- About Content -->
+                <div class="animate-fade-in-up">
+                    <h2 class="text-4xl font-serif font-bold text-luxury-cream mb-6">
+                        Why <span class="text-gradient-luxury">Choose Us</span>
+                    </h2>
+                    <p class="text-lg text-luxury-cream/70 mb-4 font-light leading-relaxed">
+                        With over 15 years of excellence in luxury digital craftsmanship, we've established ourselves as the preferred partners for discerning brands worldwide.
+                    </p>
+                    <p class="text-lg text-luxury-cream/70 mb-8 font-light leading-relaxed">
+                        Our approach merges strategic insight with technical mastery, delivering bespoke solutions that transcend expectations and drive measurable business transformation.
+                    </p>
+
+                    <!-- Key Stats -->
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="counter-box text-center hover-lift cursor-pointer">
+                            <div class="text-4xl font-serif font-bold text-luxury-gold mb-2 counter-value">500</div>
+                            <p class="text-luxury-cream/60 text-sm font-light">Premium Projects</p>
+                        </div>
+                        <div class="counter-box text-center hover-lift cursor-pointer">
+                            <div class="text-4xl font-serif font-bold text-luxury-gold mb-2 counter-value">480</div>
+                            <p class="text-luxury-cream/60 text-sm font-light">Satisfied Clients</p>
+                        </div>
+                        <div class="counter-box text-center hover-lift cursor-pointer">
+                            <div class="text-4xl font-serif font-bold text-luxury-gold mb-2 counter-value">150</div>
+                            <p class="text-luxury-cream/60 text-sm font-light">Awards</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Image -->
+                <div class="relative animate-fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="bg-gradient-to-br from-luxury-gold to-luxury-gold-dark rounded-2xl aspect-square flex items-center justify-center shadow-xl hover-lift pulse-ring border border-luxury-gold/20">
+                        <svg class="w-32 h-32 text-luxury-black opacity-30 animate-float" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TRUST SECTION ==================== -->
+    <section class="py-20 bg-gradient-to-r from-luxury-black-light to-luxury-black text-luxury-cream relative overflow-hidden">
+        <!-- Animated background -->
+        <div class="absolute inset-0">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-luxury-gold rounded-full mix-blend-multiply filter blur-3xl opacity-5 animate-sway"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-luxury-emerald rounded-full mix-blend-multiply filter blur-3xl opacity-5 animate-sway-delayed"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h2 class="text-4xl font-serif font-bold text-center mb-4">Trusted by Luxury Brands</h2>
+            <div class="luxury-divider mb-12"></div>
+
+            <!-- Premium Client Logos -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center mb-16 opacity-60">
+                <div class="p-6 border border-luxury-gold/20 rounded-lg hover-lift hover:opacity-100 transition-opacity bg-luxury-black-lighter/50">
+                    <div class="text-lg font-serif font-bold text-luxury-gold">Prestige & Co.</div>
+                </div>
+                <div class="p-6 border border-luxury-gold/20 rounded-lg hover-lift hover:opacity-100 transition-opacity bg-luxury-black-lighter/50">
+                    <div class="text-lg font-serif font-bold text-luxury-gold">Luxury Collective</div>
+                </div>
+                <div class="p-6 border border-luxury-gold/20 rounded-lg hover-lift hover:opacity-100 transition-opacity bg-luxury-black-lighter/50">
+                    <div class="text-lg font-serif font-bold text-luxury-gold">Elite Ventures</div>
+                </div>
+                <div class="p-6 border border-luxury-gold/20 rounded-lg hover-lift hover:opacity-100 transition-opacity bg-luxury-black-lighter/50">
+                    <div class="text-lg font-serif font-bold text-luxury-gold">Crown Premium</div>
+                </div>
+            </div>
+
+            <!-- Trust Signals -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center hover-lift cursor-pointer p-6 rounded-xl bg-luxury-black-lighter/50 border border-luxury-gold/10 transition-all">
+                    <div class="text-6xl mb-3 animate-float">🔒</div>
+                    <h3 class="font-serif font-bold mb-2 text-xl text-luxury-gold">Secure & Protected</h3>
+                    <p class="text-luxury-cream/60 font-light">Enterprise-grade SSL encryption and security protocols</p>
+                </div>
+                <div class="text-center hover-lift cursor-pointer p-6 rounded-xl bg-luxury-black-lighter/50 border border-luxury-gold/10 transition-all">
+                    <div class="text-6xl mb-3 animate-sway">⚡</div>
+                    <h3 class="font-serif font-bold mb-2 text-xl text-luxury-gold">Lightning Performance</h3>
+                    <p class="text-luxury-cream/60 font-light">Sub-second load times with optimized performance</p>
+                </div>
+                <div class="text-center hover-lift cursor-pointer p-6 rounded-xl bg-luxury-black-lighter/50 border border-luxury-gold/10 transition-all">
+                    <div class="text-6xl mb-3 animate-bounce">📱</div>
+                    <h3 class="font-serif font-bold mb-2 text-xl text-luxury-gold">Responsive Design</h3>
+                    <p class="text-luxury-cream/60 font-light">Perfect experience across all premium devices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-luxury-black-light to-luxury-black relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute top-20 right-20 w-40 h-40 bg-luxury-gold rounded-full opacity-5 animate-orbit"></div>
+
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-4xl font-serif font-bold text-luxury-cream mb-4">Begin Your Luxury Experience</h2>
+                <div class="luxury-divider"></div>
+                <p class="text-lg text-luxury-cream/70 font-light">
+                    Let's create something extraordinary together.
+                </p>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="bg-luxury-black-lighter/50 rounded-xl border border-luxury-gold/20 shadow-xl p-8" style="animation: fadeInUp 0.6s ease-out 0.3s both;">
+                <!-- Name Input -->
+                <div class="mb-6">
+                    <label for="name" class="block text-sm font-medium text-luxury-gold mb-2 uppercase tracking-wider">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                        placeholder="Your Name"
+                        class="w-full px-4 py-3 bg-luxury-black border border-luxury-gold/20 text-luxury-cream rounded-lg focus:border-luxury-gold focus:ring-2 focus:ring-luxury-gold/20 transition placeholder-luxury-cream/30"
+                    >
+                </div>
+
+                <!-- Email Input -->
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-medium text-luxury-gold mb-2 uppercase tracking-wider">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        placeholder="your@email.com"
+                        class="w-full px-4 py-3 bg-luxury-black border border-luxury-gold/20 text-luxury-cream rounded-lg focus:border-luxury-gold focus:ring-2 focus:ring-luxury-gold/20 transition placeholder-luxury-cream/30"
+                    >
+                </div>
+
+                <!-- Company Input -->
+                <div class="mb-6">
+                    <label for="company" class="block text-sm font-medium text-luxury-gold mb-2 uppercase tracking-wider">Company</label>
+                    <input
+                        type="text"
+                        id="company"
+                        name="company"
+                        placeholder="Your Company"
+                        class="w-full px-4 py-3 bg-luxury-black border border-luxury-gold/20 text-luxury-cream rounded-lg focus:border-luxury-gold focus:ring-2 focus:ring-luxury-gold/20 transition placeholder-luxury-cream/30"
+                    >
+                </div>
+
+                <!-- Message -->
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-luxury-gold mb-2 uppercase tracking-wider">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        required
+                        rows="5"
+                        placeholder="Tell us about your vision..."
+                        class="w-full px-4 py-3 bg-luxury-black border border-luxury-gold/20 text-luxury-cream rounded-lg focus:border-luxury-gold focus:ring-2 focus:ring-luxury-gold/20 transition placeholder-luxury-cream/30 resize-none"
+                    ></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button
+                    type="submit"
+                    class="w-full btn-glow-luxury btn-luxury btn-ripple text-luxury-black font-bold py-3 rounded-lg transition relative overflow-hidden uppercase tracking-wider"
+                >
+                    <span class="relative z-10">Send Inquiry</span>
+                </button>
+
+                <!-- Form Status -->
+                <div id="formStatus" class="mt-4 text-center"></div>
+            </form>
+
+            <!-- Contact Info -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="text-center hover-lift cursor-pointer">
+                    <div class="text-5xl mb-3 animate-bounce">📧</div>
+                    <h3 class="font-serif font-bold mb-2 text-luxury-gold">Email</h3>
+                    <p class="text-luxury-cream/60">hello@creativeluxury.com</p>
+                </div>
+                <div class="text-center hover-lift cursor-pointer">
+                    <div class="text-5xl mb-3 animate-sway">📱</div>
+                    <h3 class="font-serif font-bold mb-2 text-luxury-gold">Phone</h3>
+                    <p class="text-luxury-cream/60">+1 (888) 555-0123</p>
+                </div>
+                <div class="text-center hover-lift cursor-pointer">
+                    <div class="text-5xl mb-3 animate-orbit">📍</div>
+                    <h3 class="font-serif font-bold mb-2 text-luxury-gold">Location</h3>
+                    <p class="text-luxury-cream/60">New York, London, Dubai</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-luxury-black border-t border-luxury-gold/10 text-luxury-cream/60 py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-luxury-gold rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-rotate-slow"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-luxury-gold font-serif font-bold mb-4 text-lg">Creative Luxury</h3>
+                    <p class="text-sm font-light leading-relaxed">Crafting exceptional digital experiences for the world's most discerning brands since 2009.</p>
+                </div>
+                <div>
+                    <h4 class="text-luxury-gold font-serif font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm font-light">
+                        <li><a href="#services" class="hover:text-luxury-gold transition">Web Design</a></li>
+                        <li><a href="#services" class="hover:text-luxury-gold transition">Development</a></li>
+                        <li><a href="#services" class="hover:text-luxury-gold transition">SEO Optimization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-luxury-gold font-serif font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm font-light">
+                        <li><a href="#about" class="hover:text-luxury-gold transition">About</a></li>
+                        <li><a href="#contact" class="hover:text-luxury-gold transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-luxury-gold transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-luxury-gold font-serif font-bold mb-4">Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-luxury-gold transition hover-lift text-sm font-light">Twitter</a>
+                        <a href="#" class="hover:text-luxury-gold transition hover-lift text-sm font-light">LinkedIn</a>
+                        <a href="#" class="hover:text-luxury-gold transition hover-lift text-sm font-light">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-luxury-gold/10 pt-8 text-center text-xs font-light">
+                <p>&copy; 2024-2026 Creative Luxury Studios. All rights reserved. | Designed with precision and passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ===== ARROW KEY BACKGROUND CONTROL =====
+        const bgElements = document.querySelectorAll('.bg-element');
+        let bgPosition = { x: 0, y: 0 };
+
+        document.addEventListener('keydown', (e) => {
+            const step = 20;
+            if (e.key === 'ArrowUp') bgPosition.y -= step;
+            if (e.key === 'ArrowDown') bgPosition.y += step;
+            if (e.key === 'ArrowLeft') bgPosition.x -= step;
+            if (e.key === 'ArrowRight') bgPosition.x += step;
+
+            bgElements.forEach((el, idx) => {
+                el.style.transform = `translate(${bgPosition.x + (idx * 30)}px, ${bgPosition.y + (idx * 25)}px)`;
+            });
+
+            // Update position indicator
+            const indicator = document.querySelector('.position-indicator');
+            if (indicator) {
+                indicator.textContent = `X: ${bgPosition.x} | Y: ${bgPosition.y}`;
+            }
+        });
+
+        // ===== PARTICLE CREATION =====
+        function createParticle(x, y) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            const size = Math.random() * 5 + 3;
+            particle.style.width = size + 'px';
+            particle.style.height = size + 'px';
+            particle.style.left = x + 'px';
+            particle.style.top = y + 'px';
+            particle.style.background = `radial-gradient(circle, rgba(212, 175, 55, 0.8), rgba(212, 175, 55, 0))`;
+            particle.style.borderRadius = '50%';
+            document.body.appendChild(particle);
+            setTimeout(() => particle.remove(), 2000);
+        }
+
+        // Create luxury particles on click
+        document.addEventListener('click', (e) => {
+            for (let i = 0; i < 8; i++) {
+                createParticle(e.clientX, e.clientY);
+            }
+        });
+
+        // ===== RIPPLE EFFECT ON BUTTONS =====
+        document.querySelectorAll('.btn-ripple').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                ripple.className = 'ripple';
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                this.appendChild(ripple);
+            });
+        });
+
+        // ===== FORM HANDLING =====
+        const contactForm = document.getElementById('contactForm');
+        const formStatus = document.getElementById('formStatus');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                // Show loading state
+                formStatus.innerHTML = '<p class="text-luxury-gold font-medium animate-pulse">Processing your inquiry...</p>';
+
+                // Simulate submission
+                setTimeout(() => {
+                    formStatus.innerHTML = '<p class="text-luxury-gold-light font-medium animate-bounce">✓ Thank you. We will contact you shortly.</p>';
+                    contactForm.reset();
+
+                    setTimeout(() => {
+                        formStatus.innerHTML = '';
+                    }, 5000);
+                }, 1200);
+            });
+        }
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ===== COUNTER ANIMATION =====
+        function animateCounter(element, target, duration = 1500) {
+            let current = 0;
+            const increment = target / (duration / 16);
+            const counter = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(counter);
+                }
+                element.textContent = Math.floor(current).toLocaleString();
+            }, 16);
+        }
+
+        // Trigger counters on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counterValue = entry.target.querySelector('.counter-value');
+                    if (counterValue && !counterValue.dataset.animated) {
+                        const target = parseInt(counterValue.textContent);
+                        animateCounter(counterValue, target);
+                        counterValue.dataset.animated = 'true';
+                        observer.unobserve(entry.target);
+                    }
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.counter-box').forEach(box => {
+            observer.observe(box);
+        });
+
+        // ===== SCROLL ANIMATIONS =====
+        const fadeElements = document.querySelectorAll('.animate-fade-in-up, .luxury-card');
+        const fadeObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            fadeObserver.observe(el);
+        });
+
+        // ===== HEADER SCROLL EFFECT =====
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+                header.style.borderBottomColor = 'rgba(212, 175, 55, 0.2)';
+            } else {
+                header.classList.remove('shadow-lg');
+                header.style.borderBottomColor = 'rgba(212, 175, 55, 0.1)';
+            }
+        });
+
+        // ===== PARALLAX EFFECT =====
+        window.addEventListener('scroll', () => {
+            const parallaxElements = document.querySelectorAll('[class*="animate-float"], [class*="animate-sway"]');
+            parallaxElements.forEach((el, index) => {
+                const speed = 0.3 + (index * 0.05);
+                el.style.transform = `translateY(${window.scrollY * speed}px)`;
+            });
+        });
+
+        // ===== SEO OPTIMIZATION - Schema Markup =====
+        const schemaMarkup = {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Creative Luxury Studios",
+            "description": "Premium web design, development, and SEO optimization for luxury brands",
+            "url": "https://creativeluxury.com",
+            "telephone": "+1-888-555-0123",
+            "email": "hello@creativeluxury.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Tech Innovation Hub",
+                "addressLocality": "New York",
+                "addressRegion": "NY",
+                "postalCode": "10001",
+                "addressCountry": "US"
+            },
+            "areaServed": ["US", "UK", "UAE"],
+            "priceRange": "$$$",
+            "sameAs": [
+                "https://twitter.com/creativeluxury",
+                "https://linkedin.com/company/creative-luxury",
+                "https://instagram.com/creativeluxury"
+            ]
+        };
+
+        // Add schema markup to page
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.textContent = JSON.stringify(schemaMarkup);
+        document.head.appendChild(script);
+
+        // ===== ACCESSIBILITY IMPROVEMENTS =====
+        // Add ARIA labels dynamically
+        document.querySelectorAll('[role="button"]:not([aria-label])').forEach(btn => {
+            const text = btn.textContent.trim();
+            if (text) btn.setAttribute('aria-label', text);
+        });
+
+        // ===== PERFORMANCE OPTIMIZATION - Lazy Loading =====
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.backgroundImage = entry.target.dataset.bg;
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+
+            document.querySelectorAll('[data-bg]').forEach(el => imageObserver.observe(el));
+        }
+
+        console.log('Creative Luxury - Luxury web experiences loaded successfully.');
+    </script>
+</body>
+</html>
